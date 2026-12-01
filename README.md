@@ -8,13 +8,13 @@ A unit that combines temporal processing with routed experts must give the tempo
 
 Today the repository holds the draft slot contract in `docs/`, the [research statement](paper/sections/00_problem_statement.tex), which sets out the proposed unit, its interface and the comparisons it must pass, and the `muon-kernel` crate, which only re-exports MONAD's kernel. `protos/muon/unit.proto` imports MONAD's state proto and declares no messages. No unit coordinator or adapter exists: a conformance suite, then adapters for open-weight models, are the problems in front of it.
 
-## The kernel builds on MONAD
+## The guides cover the build and the slot design
 
 The [build guide](docs/building.md) gives the pinned MONAD dependency, kernel check and paper prerequisites. The [developer overview](docs/index.md) explains the proposed slot, capabilities and resource admission. For the adaptive-unit question and learning examples, read [Computation, state and learning](https://causality.in/muon/computation-state-and-learning/).
 
 ## MUON sits between MONAD and HENA
 
-The research layers are `MONAD (calculus) → MUON (one unit) → HENA (many units)`. Reckon is not the swarm's memory owner.
+The research layers are `MONAD (calculus) → MUON (one unit) → HENA (many units)`. Reckon does not own the swarm's memory.
 
 | Repository | Relationship |
 | --- | --- |

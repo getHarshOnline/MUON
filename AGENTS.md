@@ -1,6 +1,6 @@
 # Working on MUON
 
-A swarm needs units it can swap and compare, so MUON designs one learning unit behind a common interface; HENA's swarm is made of many such units. The `muon-kernel` crate re-exports MONAD's types. The unit coordinator and model adapters are still to be built. The first stock implementation can start on today's kernel types; MONAD's mathematical research remains paused. Later innovations and stage acceptance keep their own scope and evidence requirements.
+A swarm needs units it can swap and compare, so MUON designs one learning unit behind a common interface; HENA's swarm is made of many such units. The `muon-kernel` crate re-exports MONAD's types. The unit coordinator and model adapters are still to be built. The first stock implementation can start on today's kernel types without waiting for MONAD's paused mathematical research. Later innovations and stage acceptance keep their own scope and evidence requirements.
 
 Start with [README.md](README.md), the [unit design](docs/index.md) and the [build guide](docs/building.md). `kernel/` holds Rust, `paper/` the draft and shared definitions, and `protos/` the proposed language interface.
 
