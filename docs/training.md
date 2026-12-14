@@ -1,6 +1,6 @@
 # Plan a training or evaluation run
 
-This is the procedure MUON's training and evaluation harness must follow. The harness is not built yet and no run has been performed; the first stock implementation can start on today's kernel types without waiting for MONAD's paused mathematical research. Later training follows its stage's agreed scope and the requirements below.
+This is the procedure MUON's training and evaluation harness must follow. The harness is not built yet and no run has been performed; the first stock implementation can start on today's kernel types without waiting for MONAD's mathematical research. Later training follows its stage's agreed scope and the requirements below.
 
 The stock stage evaluates existing models without finetuning. Parameter-efficient finetuning begins in the hardened stage at the earliest, with each finetuned checkpoint labelled as a variant in the unit comparison. Later micro-transformer training uses the same data, comparison and release requirements.
 

@@ -1,6 +1,6 @@
 # Resource admission and slot conformance
 
-These are the proposed records and tests for MUON’s version-0 unit interface. No unit coordinator or adapter implements them yet. The first stock implementation can use today's kernel types without waiting for MONAD's paused mathematical research. The [developer overview](index.md) explains the five sets of calls and the capability report, with worked examples of quantity and error comparisons.
+These are the proposed records and tests for MUON’s version-0 unit interface. No unit coordinator or adapter implements them yet. The first stock implementation can use today's kernel types without waiting for MONAD's mathematical research. The [developer overview](index.md) explains the five sets of calls and the capability report, with worked examples of quantity and error comparisons.
 
 The caller, estimator, unit and allocator have different responsibilities. Admission checks whether a request is eligible; a reservation allocates capacity to a particular attempt. Keep both decisions explicit before inference. Define the caller-requirement, estimated-demand, fixed-capacity and admission-decision schemas with the first typed unit interface. Define availability and reservation records with the first shared pool, whether HENA or a standalone unit coordinator owns it, as described in [HENA's design](https://github.com/getHarshOnline/HENA/blob/main/docs/index.md#shared-resources-need-a-swarm-level-decision).
 

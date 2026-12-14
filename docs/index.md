@@ -4,7 +4,7 @@ A caller that swaps one model for another needs the same calls from both. MUON (
 
 > [!IMPORTANT]
 >
-> **The interface is a design.** The `muon-kernel` crate re-exports MONAD’s kernel. The draft v0 contract below has no unit coordinator or adapter implementation. The first stock implementation can use today's kernel types without waiting for MONAD's paused mathematical research.
+> **The interface is a design.** The `muon-kernel` crate re-exports MONAD’s kernel. The draft v0 contract below has no unit coordinator or adapter implementation. The first stock implementation can use today's kernel types without waiting for MONAD's mathematical research.
 
 ::::card-group
 
