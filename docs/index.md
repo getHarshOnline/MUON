@@ -44,7 +44,7 @@ A capability report identifies the model revision, tokenizer, quantization, back
 
 The report describes fixed capacity and supported behavior. Free capacity changes as work reserves or releases it, so it belongs to the allocator used by the standalone unit coordinator or HENA.
 
-When choosing an adapter, check the operations and fidelity in its capability report. If it exposes only cache occupancy, a caller that needs typed state must choose a different one. Two units that meet the interface can still return different answers or have different costs. Use a task comparison before replacing one.
+When choosing an adapter, check the operations and fidelity in its capability report. If it exposes only cache occupancy, a caller that needs typed state must choose a different one. Two units that meet the interface can still return different answers or have different costs. Use a task comparison before replacing one. For a road closure, try a later journey after the notice expires. Can the caller tell whether the unit consulted a fresh report, used its saved notice or learned a weekly restriction? An adapter that exposes only the answer cannot settle that question.
 
 ## Admission and reservation answer different questions
 

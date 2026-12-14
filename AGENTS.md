@@ -6,11 +6,11 @@ Start with [README.md](README.md), the [unit design](docs/index.md) and the [bui
 
 ## Build and check
 
-The kernel fetches MONAD's kernel at the commit `kernel/Cargo.toml` pins. Run from this root:
+Cargo fetches MONAD's kernel at the commit `kernel/Cargo.toml` pins. Run from this root:
 
 ```sh
 cargo check --manifest-path kernel/Cargo.toml
-make -C paper all
+make -C paper all validate
 ```
 
 The paper needs Make, Bash, a TeX installation with `pdflatex` and `bibtex`, and `pdftotext` for the rendered-text check. Read the build guide's paper checks and inspect the PDF. Compilation checks the re-export; the [research statement](paper/sections/00_problem_statement.tex) defines proposed work and does not establish a working unit.

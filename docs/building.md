@@ -17,12 +17,12 @@ Use Rust and Cargo. From the MUON repository root:
 
 ## Build the paper
 
-Install Make, Bash and a TeX distribution providing `pdflatex` and `bibtex`. Use `pdftotext` to inspect the rendered text as well as opening the PDF.
+Install Make, Bash and a TeX distribution providing `pdflatex` and `bibtex`. Install `pdftotext` for the required text check and open the PDF to inspect the layout.
 
 From MUON’s repository root, run:
 
 ```bash
-make -C paper all
+make -C paper all validate
 ```
 
 Open `paper/MUON.pdf` and check the text. The master imports MUON’s definitions and MONAD’s. If TeX reports a missing definitions file, check that `paper/shared/monad/definitions.tex` exists. This build uses only those two sets of shared definitions.

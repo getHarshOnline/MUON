@@ -5,7 +5,7 @@
 
 \title{MUON: Micro-Unit Operating Network}
 \author{Harsh Joshi}
-\date{\today}
+\date{}
 
 % Import MONAD canonical definitions
 \input{shared/monad/definitions}
@@ -16,7 +16,7 @@
 \maketitle
 
 \begin{abstract}
-MUON proposes a common interface for reasoning units, beginning with stock-model adapters and retaining a small learning unit as its long-term design. The interface would make inference, state fidelity, ordered observations, resource refusal and capability identity explicit, while keeping conformance, task adequacy and substitution as separate claims. The research asks whether many small units can compete with a stronger single unit, a mixture of units and a no-swarm control at matched cost. Coordination costs and a minimum task capability govern that comparison. Surprise-driven learning and the combination of separately learned cores remain hypotheses to test. This statement defines the proposed work and its failure conditions; the current kernel re-exports MONAD's types and implements neither the interface nor a learning unit.
+What must a reasoning unit expose before a caller can replace it? MUON specifies an interface for inference, state, ordered observations, resources and recovery. The first comparison uses adapters for existing models. A small learning unit is the longer-term proposal. We ask whether many units can meet a task's minimum standard at lower total cost than a stronger single unit, a mixture or a system without a swarm. The comparison includes coordination. Learning from surprise and combining separately learned cores remain hypotheses.
 \end{abstract}
 
 \input{sections/00_problem_statement}

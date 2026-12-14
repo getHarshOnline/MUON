@@ -1,10 +1,7 @@
-//! The adaptive learning unit of Causality's research stack, behind the common interface
-//! that HENA swarms compose.
-//!
-//! A swarm needs units it can swap and compare, which takes one slot contract with explicit
-//! capabilities and limits. This crate builds on MONAD's formal types for a unit's state,
-//! observations and resource budget, and re-exports them today; Q-MUON keeps the same
-//! boundary for quantum units. The draft slot contract is in `docs/`; the slot conformance suite,
-//! then the model adapters, are the work in front of it.
+//! A caller needs to know what it can observe when it replaces a reasoning unit.
+//! MUON re-exports MONAD's kernel for state, observation and resource types.
+//! The proposed slot in `docs/index.md` describes what an adapter must expose
+//! and when it must refuse a request. HENA would use that slot for each unit.
+//! The first adapter and its conformance tests are still to be built.
 
 pub use monad_kernel;

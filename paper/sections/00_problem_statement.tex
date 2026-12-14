@@ -25,7 +25,7 @@ Three claims require separate evidence. \emph{Conformance} establishes the calla
 
 \section{The proposed learning unit}
 
-The micro-transformer unit would compute from its own state and inputs. HENA would route sparse messages between units. Memory would be distributed across units and the stores their owners maintain, with observations and retention expressed through Reckon's record semantics. The unit emits records and may supply scores; the store's owner decides what is kept. The design has no central coordinating hub and installs no separate production memory system inside each unit.
+In this design, each micro-transformer computes from its own state and inputs. HENA routes sparse messages between units. Memory is distributed across the units and their owners' stores. Reckon's records describe what each unit observes and what the store retains. The unit emits records and may supply scores; the store's owner decides what is kept. The design has no central coordinating hub and installs no separate production memory system inside each unit.
 
 Selective state-space processing and routed experts are candidate ingredients, not a selected architecture. Sparse autoencoders remain instruments for examining representations, rather than a mandatory component of the unit. A small unit is expected to be weaker than the small open models of its day. The task's capability floor must therefore be measured before apparent savings from reducing size can count as an advantage.
 
@@ -33,7 +33,7 @@ Surprise-driven learning supplies three questions: whether a bounded signal can 
 
 An admitted learning-rate controller must stay between declared positive finite limits. A keep score must also be finite and bounded, with its profile and threshold recoverable during replay. Structural search may emit versioned hypotheses; it cannot change authoritative structure on the strength of surprise alone. Each mechanism needs ablations, held-out tasks, negative controls, thresholds fixed in advance and rollback to the last admitted profile.
 
-A surprising residual may reflect noise, an inadequate model, drift or insufficient resources. It does not establish a missing causal variable. A structural claim requires separate interventional or quasi-experimental evidence, negative controls and compatibility with MONAD's account of what can be distinguished. Rejection or an inconclusive comparison leaves the structure unchanged. Any adaptive state must remain bounded, versioned, checkpointed and auditable behind the unchanged slot; it cannot authorise an external action or activate its own successor.
+A road closure may be an exception, a weekly restriction or a fault in the feed. Saving the notice, learning a rule and checking another source would then produce different results on the next journey. A surprising residual may reflect noise, an inadequate model, drift or insufficient resources. It does not establish a missing causal variable. A structural claim requires separate interventional or quasi-experimental evidence, negative controls and compatibility with MONAD's account of what can be distinguished. Rejection or an inconclusive comparison leaves the structure unchanged. Any adaptive state must remain bounded, versioned, checkpointed and auditable behind the unchanged slot; it cannot authorise an external action or activate its own successor.
 
 \section{What a combined design must show}
 
@@ -43,7 +43,7 @@ A unit that combines temporal processing with routed experts must give the tempo
 
 The cognitive-core question connects a small learning unit with experience accumulated by different people on different machines: what could two separately learning cores share, and how might their weights combine? Averaging and model soups are candidate methods; neither is evidence that a merge preserves either person's learning.
 
-The experiment would first establish compatible checkpoints and training histories and identify what each core had learned. A candidate combination must be compared with both unchanged cores for retained capability, interference, privacy and resource cost. Each owner separately permits any use of records, derived training data or weights. Compatibility or a shared household does not supply that permission. Keeping the cores separate, declining a transfer, rejecting a harmful merge and returning to either baseline must remain possible.
+The experiment would first establish compatible checkpoints and training histories and identify what each core had learned. A candidate combination must be compared with both unchanged cores for retained capability, interference, privacy and resource cost. Each owner separately permits any use of records, derived training data or weights. Keeping the cores separate, declining a transfer, rejecting a harmful merge and returning to either baseline must remain possible.
 
 This question neither makes MUON an operational judgment service nor selects it for one. A future consumer must define its own supported interface, comparison, admission and recovery requirements. Permission to process someone's work does not establish permission to train on it.
 
