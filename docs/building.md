@@ -1,12 +1,12 @@
 # Building
 
-Compile MUON’s `muon-kernel` crate or build its draft paper locally. The kernel uses MONAD’s crate, which Cargo fetches from MONAD’s repository at the commit the [kernel manifest](../kernel/Cargo.toml) pins. The paper builds from its own copies of MONAD’s and MUON’s definitions in `paper/shared/`, so neither build needs another checkout.
+Compile MUON’s `muon-kernel` crate or build its draft paper locally. The kernel needs the exact MONAD revision in the [kernel manifest](../kernel/Cargo.toml). The paper uses its own copies of MONAD’s and MUON’s definitions in `paper/shared/`.
 
 ## Check the kernel
 
 Use Rust and Cargo. From the MUON repository root:
 
-1. Make sure Cargo can reach GitHub. The first check fetches `monad-kernel` at the pinned commit; later checks reuse Cargo’s copy, and `--offline` works once it is cached.
+1. Check which revision of `monad-kernel` you have. The development commit in this guide is outside MONAD’s public history. Cargo can use a cached copy. For a fresh checkout, use the manifest and build instructions that came with the public MUON source.
 2. Compile the kernel crate:
 
    ```bash
