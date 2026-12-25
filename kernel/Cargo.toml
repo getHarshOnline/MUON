@@ -6,4 +6,4 @@ description = "MONAD re-export for comparing reasoning units behind a common int
 license = "AGPL-3.0-or-later"
 
 [dependencies]
-monad-kernel = { git = "https://github.com/getHarshOnline/MONAD.git", rev = "e108da884b21b6f92ef4d0ff84a4835e0c7419f0" }
+monad-kernel = { git = "https://github.com/getHarshOnline/MONAD.git", rev = "dc1ef28bfc2a54aec708698b63e4e12c87f20a60" }

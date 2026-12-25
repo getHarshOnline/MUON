@@ -5,7 +5,7 @@ version = 4
 [[package]]
 name = "monad-kernel"
 version = "0.1.1"
-source = "git+https://github.com/getHarshOnline/MONAD.git?rev=e108da884b21b6f92ef4d0ff84a4835e0c7419f0#e108da884b21b6f92ef4d0ff84a4835e0c7419f0"
+source = "git+https://github.com/getHarshOnline/MONAD.git?rev=dc1ef28bfc2a54aec708698b63e4e12c87f20a60#dc1ef28bfc2a54aec708698b63e4e12c87f20a60"
 
 [[package]]
 name = "muon-kernel"

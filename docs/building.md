@@ -6,7 +6,7 @@ Compile MUON’s `muon-kernel` crate or build its draft paper locally. The kerne
 
 Use Rust and Cargo. From the MUON repository root:
 
-1. Check which revision of `monad-kernel` you have. The development commit in this guide is outside MONAD’s public history. Cargo can use a cached copy. For a fresh checkout, use the manifest and build instructions that came with the public MUON source.
+1. Give Cargo access to the pinned MONAD commit on GitHub or use a cached copy. For a build from the cache, add `--offline` to the command below.
 2. Compile the kernel crate:
 
    ```bash
